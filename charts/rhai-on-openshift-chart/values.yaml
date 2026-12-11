@@ -500,7 +500,7 @@ dependencies:
     dependencies:
       certManager: true
     olm:
-      channel: stable-v1.0
+      channel: stable-v1.1
       name: leader-worker-set
       namespace: openshift-lws-operator
       targetNamespaces:
@@ -717,6 +717,10 @@ dependencies:
     #       enabled: true
     #     dcgmExporter:
     #       enabled: true
+    #       # GPU Operator certified channel v25.10 pod mapping.
+    #       env:
+    #         - name: DCGM_EXPORTER_KUBERNETES
+    #           value: "true"
     #     gfd:
     #       enabled: true
     #     migManager:
